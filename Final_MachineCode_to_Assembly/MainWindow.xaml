@@ -1,0 +1,30 @@
+﻿<Window x:Class="Final_MachineCode_to_Assembly.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Final_MachineCode_to_Assembly"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="29*"/>
+            <ColumnDefinition Width="71*"/>
+        </Grid.ColumnDefinitions>
+        <TextBox x:Name="InputTextBox" HorizontalAlignment="Left" Margin="59,73,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="247" Height="80" Grid.ColumnSpan="2"/>
+        <TextBox  x:Name="OutputTextBox" HorizontalAlignment="Left" Height="80" Margin="275,73,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="235" RenderTransformOrigin="0.513,0.515" Grid.Column="1"/>
+        <Button Content="Button" Click="Button_Click" HorizontalAlignment="Left" Margin="406,284,0,0" VerticalAlignment="Top" Width="104" Height="42" Grid.Column="1"/>
+        <CheckBox x:Name="ConversionCheckBox" Content="Assembly to Machine Code" 
+ HorizontalAlignment="Left" Margin="83,165,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.495,0.551" Height="24" Width="200" Grid.Column="1">
+            <CheckBox.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="0.644"/>
+                    <TranslateTransform X="-0.014" Y="-0.01"/>
+                </TransformGroup>
+            </CheckBox.RenderTransform>
+        </CheckBox>
+
+    </Grid>
+</Window>
