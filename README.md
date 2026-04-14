@@ -26,3 +26,71 @@ A WPF (.NET 9) desktop application that converts between RISC-V assembly instruc
 ### Installation
 
 1. Clone the repository:
+2.  Build the project: 
+3. Run the application:
+
+
+## Usage
+
+1. Enter a RISC-V instruction or machine code in the input field
+2. Use the checkbox to specify conversion direction:
+   - **Checked**: Assembly to Machine Code
+   - **Unchecked**: Machine Code to Assembly
+3. Click the "Convert" button to see the result
+4. The output will be displayed in the output field
+
+### Examples
+
+**Assembly to Machine Code:**
+
+
+**Machine Code to Assembly:**
+
+
+## Supported Instructions
+
+### R-Type
+add, sub, sll, slt, sltu, xor, srl, sra, or, and
+
+### I-Type
+addi, slti, sltiu, xori, ori, andi, slli, srli, srai, lb, lh, lw, lbu, lhu, jalr
+
+### S-Type
+sb, sh, sw
+
+### U-Type
+lui, auipc
+
+### B-Type
+beq, bne, blt, bge, bltu, bgeu
+
+### J-Type
+jal
+
+## Architecture
+
+The project is structured with the following components:
+
+- **MainWindow.xaml**: UI interface
+- **MainWindow.xaml.cs**: Main application logic
+- **Models/**: Instruction type implementations
+  - `TypeR.cs`: R-type instruction handler
+  - `TypeI.cs`: I-type instruction handler
+  - `TypeS.cs`: S-type instruction handler
+  - `TypeU.cs`: U-type instruction handler
+  - `TypeB.cs`: B-type instruction handler
+  - `TypeJ.cs`: J-type instruction handler
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Contributing
+
+Contributions are welcome! Feel free to submit issues or pull requests.
+
+## Acknowledgments
+
+- RISC-V ISA Specification
+
+
